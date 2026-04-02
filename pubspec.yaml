@@ -1,0 +1,79 @@
+name: goku
+description: A new Flutter project.
+
+publish_to: "none"
+
+version: 2.3.6+1
+
+environment:
+  sdk: ">=2.18.4 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  localization: ^2.1.0
+  http: ^0.13.5
+  dropdown_search2: ^1.0.2
+  intl: ^0.18.0
+  email_validator: ^2.1.17
+  platform_device_id:
+    git:
+      url: https://github.com/faridfedora/platform_device_id_kotlin_updated.git
+      ref: master
+  deep_pick: ^0.10.0
+  shared_preferences: ^2.0.11
+  image_picker: ^0.8.6
+  path_provider: ^2.0.11
+  latlong2: ^0.8.1
+  location: ^4.4.0
+  geocoding: ^2.0.4
+  trust_location: ^2.0.13
+  photo_view: ^0.14.0
+  restart_app: ^1.1.1+1
+  onesignal_flutter: ^3.5.0
+  icons_plus: ^2.0.0
+  flutter_dotenv: ^6.0.0
+  win32: 3.0.1
+  cached_network_image: 3.2.0
+  flutter_map: 2.1.0
+  flutter_blurhash: 0.6.0
+  dropdown_button2: 1.9.0
+  flutter_image_compress: ^2.1.0
+  share_plus: ^6.3.3
+  url_launcher: ^6.1.10
+  package_info_plus: ^3.1.2
+  android_intent_plus: ^3.1.9
+  device_info_plus: ^8.2.2
+  flutter_jailbreak_detection: ^1.10.0
+  syncfusion_flutter_charts: ^20.4.54
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_launcher_icons: "^0.11.0"
+  flutter_test:
+    sdk: flutter
+
+dependency_overrides:
+  location:
+    git:
+      url: https://github.com/781flyingdutchman/flutterlocation.git
+      ref: V4
+      path: packages/location
+
+  flutter_lints: ^2.0.0
+
+flutter_icons:
+  android: "launcher_icon"
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/bsm.png
+    - assets/user.png
+    - assets/thumb.jpg
+    - .env

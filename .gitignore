@@ -1,3 +1,59 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+.metadata
+
+# Environment
+.env
+.env.*
+
+# FVM
+.fvm/
+.fvmrc
+
+# Logs
+*.log
+*.tmp
+*.swp
+*.lock
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+
+# IDE
+.idea/
+.vscode/
+
+# Android
+.gradle/
+local.properties
+key.properties
+*.jks
+
+# iOS
+ios/Pods/
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+
+# macOS
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# Windows
+windows/flutter/generated_plugin_registrant.*
+
+# Linux
+linux/flutter/generated_plugin_registrant.*
+
+# System
+.DS_Store
+Thumbs.db
+
 # Miscellaneous
 *.class
 *.lock
